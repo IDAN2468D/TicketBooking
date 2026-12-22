@@ -55,5 +55,11 @@
   "engines": {
     "node": ">=18"
   },
-  "packageManager": "yarn@3.6.4"
+  "packageManager": "yarn@3.6.4",
+  "overrides": {
+    "plist": "^5.0.1"
+  },
+  "resolutions": {
+    "plist": "^5.0.1"
+  }
 }
